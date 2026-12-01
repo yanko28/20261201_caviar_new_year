@@ -23,6 +23,7 @@
 .gift-channel-links{display:flex;flex-wrap:wrap;gap:8px}
 .gift-channel-links .btn{flex:1 0 auto;width:auto;margin:0;padding-inline:16px}
 .gift-message-status{font-size:13px;color:#666;margin:8px 0 0}
+.gift-max-hint{font-size:12px;line-height:1.45;color:#777;margin:8px 0 0}
 .gift-message{display:block;width:100%;margin-top:8px;padding:8px 10px;border:1px solid #b8aa91;background:#fff;color:var(--ink);font:inherit;font-size:14px;resize:vertical}
 .gift-message[hidden],.gift-message-status[hidden]{display:none}
 @media(max-width:760px){.gift-selection{display:block}.gift-selection-actions{width:100%;min-width:0;margin-top:18px}.gift-channel-links .btn{flex:1 1 30%}}.recommend-card{background:#393838;padding:18px;display:flex;flex-direction:column;min-height:430px}.recommend-card img{width:100%;height:260px;object-fit:cover;margin-bottom:20px}.recommend-card h3{font-size:25px;margin:0 0 18px}.recommend-card .btn{width:100%;margin-top:auto}
@@ -51,6 +52,7 @@
       <a class="btn" id="giftTelegram" href="https://t.me/Caviar_Russia_officiall" target="_blank" rel="noopener">Telegram</a>
       <a class="btn" id="giftWhatsapp" href="https://wa.me/79101040490" target="_blank" rel="noopener">WhatsApp</a>
     </div>
+    <p class="gift-max-hint">При открытии MAX текст скопируется. Вставьте его в чат.</p>
     <p class="gift-message-status" id="giftMessageStatus" role="status" hidden>Текст скопирован. Вставьте его в чат MAX.</p>
     <textarea class="gift-message" id="giftMessage" rows="3" readonly hidden aria-label="Сообщение для MAX"></textarea>
   </div>
